@@ -1,6 +1,6 @@
 # Market Protocol — Technical Documentation (PxG)
 
-Technical analysis and reverse engineering notes for the **Market** system of the PokeXGames client (`pxgme.exe`).
+Technical analysis and reverse engineering notes for the **Market** system of the PokeXGames (PokeTibia, OTClient-based Pokémon MMO),  client (`pxgme.exe`).
 
 ---
 
